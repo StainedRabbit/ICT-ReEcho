@@ -2017,11 +2017,7 @@ function renderWorkflow() {
             </div>
           </div>
         </details>
-        <details class="professional-prompt">
-          <summary>Professional AI prompt</summary>
-          <pre><code>${escapeHtml(buildHandoutPrompt(step))}</code></pre>
-          <button class="mini-btn copy-step" type="button" data-step="${index}">Copy Professional Prompt</button>
-        </details>
+        
       </article>
     `;
   }).join("");
